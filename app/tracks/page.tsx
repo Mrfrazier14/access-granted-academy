@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
+import CareerPathways from "@/components/CareerPathways";
 
 export default async function TracksPage() {
   const tracks = await prisma.track.findMany({
@@ -12,13 +13,16 @@ export default async function TracksPage() {
       <section className="page-header">
         <div className="container">
           <span className="prompt">ls ./tracks</span>
-          <h1>Learning Tracks</h1>
-          <p>Choose a track below. Each one is organized into modules and lessons you can work through at your own pace.</p>
+          <h1>Career pathways &amp; learning tracks</h1>
+          <p>Choose a technical career pathway, explore the full course catalog, and build professional skills alongside your technical work.</p>
         </div>
       </section>
 
       <section className="section">
         <div className="container">
+          <CareerPathways />
+          <div className="card skill-callout"><div><h3>Professional skills &amp; ticketing lab</h3><p>Communication, troubleshooting, ticket prioritization, documentation and escalation practice.</p></div><Link className="btn btn-primary" href="/professional-skills">Practice now</Link></div>
+          <div className="section-intro catalog-heading"><h2>Full course catalog</h2><p>Work through modules, lessons and quizzes at your own pace.</p></div>
           <div className="grid grid-2">
             {tracks.map((track) => {
               const lessonCount = track.modules.reduce(

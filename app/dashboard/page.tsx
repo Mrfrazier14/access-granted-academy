@@ -45,7 +45,7 @@ export default async function DashboardPage() {
           <span className="prompt">cat dashboard.log</span>
           <h1>Welcome back, {session.user.name}</h1>
           <p>
-            You've completed {completedIds.size} of {totalLessons} lessons across all
+            You&apos;ve completed {completedIds.size} of {totalLessons} lessons across all
             tracks.
           </p>
           <div style={{ display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>

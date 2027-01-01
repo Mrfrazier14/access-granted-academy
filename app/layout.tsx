@@ -4,9 +4,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Access Granted Academy | AI, Cybersecurity, IT & Software Engineering",
+  title: "Access Granted Academy | Help Desk, Networking, Software & Cybersecurity",
   description:
-    "Hands-on AI, cybersecurity, IT, and software engineering education, live workshops, business training, tech media, and practical learning from Access Granted Academy.",
+    "Practical help desk, network engineering, software engineering and cybersecurity education. Learn professional communication, ticketing, troubleshooting, AI and more with Access Granted Academy.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

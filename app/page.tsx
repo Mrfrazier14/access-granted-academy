@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
+import CareerPathways from "@/components/CareerPathways";
+import EducationLinks from "@/components/EducationLinks";
 
 export default async function HomePage() {
   const tracks = await prisma.track.findMany({
@@ -9,26 +11,40 @@ export default async function HomePage() {
 
   return (
     <>
-      <section className="hero">
-        <div className="container">
-          <span className="prompt">whoami</span>
-          <h1>
-            Learn <span className="highlight">AI</span>, <span className="highlight">Cybersecurity</span>, IT &amp;{" "}
-            <span className="highlight">Software Engineering</span>.
-          </h1>
-          <p className="lead">
-            Access Granted Academy is a hands-on technology education platform built by Aaron Frazier. Learn through practical lessons, live workshops, business training, media, and real-world technology content — from IT fundamentals to AI automation and secure software development.
-          </p>
-          <div className="hero-actions">
-            <Link href="/sign-up" className="btn btn-primary">Start Learning — Free</Link>
-            <Link href="/workshops" className="btn btn-outline">Explore Workshops</Link>
+      <section className="hero academy-hero">
+        <div className="container academy-hero-grid">
+          <div className="academy-hero-copy">
+            <span className="prompt">access granted / career academy</span>
+            <h1>Build the skills to <span className="highlight">solve real technology problems.</span></h1>
+            <p className="lead">Start in help desk and IT support, grow into network engineering, build software, and protect systems. Learn technical depth, clear communication and the habits employers need.</p>
+            <div className="hero-actions">
+              <Link href="/tracks" className="btn btn-primary">Choose your learning path</Link>
+              <Link href="/professional-skills" className="btn btn-outline">Try the ticketing lab</Link>
+            </div>
+            <div className="hero-meta"><span>Free learning tracks</span><span>Practical exercises</span><span>Career development</span></div>
           </div>
+          <aside className="hero-console" aria-label="Example learning workflow">
+            <div className="console-top"><span>TRAINING ENVIRONMENT</span><span className="console-status">PRACTICE</span></div>
+            <p className="path-number">SCENARIO / AG-101</p>
+            <h2>Classroom connectivity issue</h2>
+            <p>A teacher reports that students cannot access the learning portal.</p>
+            <ol className="console-steps"><li><span>01</span> Listen &amp; establish impact</li><li><span>02</span> Check connectivity &amp; evidence</li><li><span>03</span> Document and escalate safely</li><li><span>04</span> Verify the fix with users</li></ol>
+            <Link href="/professional-skills#ticket-workspace" className="path-link">Practice this workflow <span aria-hidden="true">↗</span></Link>
+          </aside>
         </div>
       </section>
 
       <section className="section">
         <div className="container">
-          <div className="section-intro"><span className="prompt">ls ./tracks</span><h2>Learning Tracks</h2><p>Build your foundation, then expand into security, software, and AI.</p></div>
+          <div className="section-intro"><span className="prompt">career pathways</span><h2>Choose your technical path</h2><p>Four focused pathways built from the Academy&apos;s existing IT, networking, software and security lessons.</p></div>
+          <CareerPathways />
+          <div className="card skill-callout"><div><span className="path-number">CORE SKILLS / ALL CAREERS</span><h3>Professional skills, communication &amp; ticketing</h3><p>Practice customer support, speaking clearly, problem-solving, analysis, ticket prioritization, documentation and escalation with fictional scenarios.</p></div><Link href="/professional-skills" className="btn btn-primary">Start the free lab</Link></div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="section-intro"><span className="prompt">lesson catalog</span><h2>Learning Tracks &amp; AI</h2><p>Explore the full lesson catalog. AI and automation complement your core technical skills.</p></div>
           <div className="grid grid-2">
             {tracks.map((track) => {
               const lessonCount = track.modules.reduce((sum, m) => sum + m.lessons.length, 0);
@@ -60,7 +76,7 @@ export default async function HomePage() {
             <Link href="/media" className="card-link"><div className="card"><h3>Access Granted Media</h3><p>Explore the main YouTube channel, podcast, AI content, cybersecurity, SWE, Las Vegas technology and business conversations.</p></div></Link>
             <Link href="/media" className="card-link"><div className="card"><h3>Tech Reviews</h3><p>iPhone, MacBook, PCs, AI hardware, developer gear, software, cybersecurity products, and business technology reviewed from a practical professional perspective.</p></div></Link>
           </div>
-          <div className="hero-actions" style={{ marginTop: "2rem" }}><a href="https://www.youtube.com/@AccessGranted-26" target="_blank" rel="noopener noreferrer" className="btn btn-primary">YouTube</a><a href="https://www.tiktok.com/@aaron.frazier.jr6" target="_blank" rel="noopener noreferrer" className="btn btn-outline">TikTok</a></div>
+          <div className="education-section"><EducationLinks /></div>
         </div>
       </section>
 

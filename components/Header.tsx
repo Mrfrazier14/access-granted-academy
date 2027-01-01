@@ -12,14 +12,15 @@ export default async function Header() {
           <span className="bracket">/&gt;</span>
         </Link>
         <div className="nav-links">
-          <Link href="/tracks">~/tracks</Link>
-          <Link href="/ai">~/ai</Link>
-          <Link href="/workshops">~/workshops</Link>
-          <Link href="/business-training">~/business</Link>
-          <Link href="/media">~/media</Link>
-          <Link href="/coding">~/coding</Link>
-          <Link href="/interview-prep">~/interview-prep</Link>
-          <Link href="/pricing">~/pricing</Link>
+          <Link href="/tracks">Learning paths</Link>
+          <Link href="/professional-skills">Skills lab</Link>
+          <Link href="/ai">AI</Link>
+          <Link href="/workshops">Workshops</Link>
+          <Link href="/business-training">Business</Link>
+          <Link href="/media">Education media</Link>
+          <Link href="/coding">Coding</Link>
+          <Link href="/interview-prep">Interviews</Link>
+          <Link href="/pricing">Pricing</Link>
           {session?.user ? (
             <>
               <Link href="/dashboard">~/dashboard</Link>
