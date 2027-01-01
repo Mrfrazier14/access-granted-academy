@@ -1,3 +1,5 @@
+import EducationLinks from "@/components/EducationLinks";
+
 export default function MediaPage() {
   return (
     <>
@@ -5,11 +7,8 @@ export default function MediaPage() {
         <div className="container">
           <span className="prompt">./media --watch --listen</span>
           <h1>Access Granted <span className="highlight">Media</span></h1>
-          <p className="lead">Technology education beyond the classroom: YouTube, podcast conversations, hands-on demonstrations, AI builds, cybersecurity education, software engineering, and practical tech reviews.</p>
-          <div className="hero-actions">
-            <a href="https://www.youtube.com/@AccessGranted-26" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Watch on YouTube</a>
-            <a href="https://www.tiktok.com/@aaron.frazier.jr6" target="_blank" rel="noopener noreferrer" className="btn btn-outline">Follow on TikTok</a>
-          </div>
+          <p className="lead">Technology education beyond the classroom: help desk, network engineering, software engineering, cybersecurity, AI builds, technical career development and practical tech reviews.</p>
+          <EducationLinks compact />
         </div>
       </section>
 
@@ -17,6 +16,8 @@ export default function MediaPage() {
         <div className="container">
           <div className="section-intro"><span className="prompt">ls ./media</span><h2>What We Cover</h2><p>Content built around learning, building, securing, and understanding modern technology.</p></div>
           <div className="grid grid-2">
+            <div className="card"><h3>Help Desk &amp; IT Support</h3><p>Endpoint troubleshooting, account access, ticket ownership, communicating with users and documenting resolutions.</p></div>
+            <div className="card"><h3>Network Engineering</h3><p>Connectivity diagnostics, IP addressing, DNS, DHCP, routing, switching and real-world network fundamentals.</p></div>
             <div className="card"><h3>AI &amp; Automation</h3><p>AI demonstrations, agents, automation, business use cases, developer workflows, tools, and practical experiments.</p></div>
             <div className="card"><h3>Cybersecurity</h3><p>Security fundamentals, awareness, privacy, emerging threats, tools, career development, and cybersecurity for businesses.</p></div>
             <div className="card"><h3>Software Engineering</h3><p>Full-stack development, Python, JavaScript, APIs, projects, debugging, developer tools, and building AI-powered applications.</p></div>

@@ -79,7 +79,7 @@ export default async function TrackDetailPage({
       <section className="section">
         <div className="container">
           {track.modules.map((module) => (
-            <div key={module.id} style={{ marginBottom: 40 }}>
+            <div key={module.id} id={module.slug} className="track-module" style={{ marginBottom: 40 }}>
               <h2 style={{ fontSize: "1.2rem" }}>{module.title}</h2>
               <p>{module.summary}</p>
               <div className="grid grid-3">

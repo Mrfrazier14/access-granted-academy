@@ -1,6 +1,6 @@
 # Access Granted Academy
 
-A freeCodeCamp/HackTheBox-style learning platform for Cybersecurity and Software Engineering, built by Aaron Frazier.
+A practical career academy built by Aaron Frazier for help desk & IT support, network engineering, software engineering and cybersecurity, with AI, professional skills and educational media.
 
 ## Stack
 
@@ -18,6 +18,9 @@ npm run dev                 # starts the app on http://localhost:3000
 
 ## What's here
 
+- **4 career pathways**: Help Desk & IT Support, Network Engineering, Software Engineering, and Cybersecurity. The first two link into separate modules of the existing IT & Networking curriculum, preserving progress and certificates.
+- **Professional Skills & Service Desk Lab**: six fictional support scenarios, immediate feedback and a local-only ticket writing exercise. Covers communication, analytical problem solving, priority, escalation and documentation. No real ticketing integration, customer data or server persistence.
+- **Education links**: YouTube, Instagram, TikTok, Linktree and GitHub.
 - **3 learning tracks** (free forever): IT & Networking Fundamentals, Cybersecurity Fundamentals, Software Engineering & Full Stack Dev — each with 6 modules, 12 lessons (easy → hard), and 6 quizzes (36 lessons / 18 quizzes total)
 - **Tiers**: Free / Pro ($10) / Max ($20), monthly or yearly, plus one-time donations
 - **Coding problems**: 6 problems (Easy/Medium/Hard), graded live in the browser via an isolated Web Worker — no server-side code execution
@@ -45,3 +48,7 @@ Donations use Stripe Checkout with a dynamic amount — no separate product/pric
 - **HackTheBox-style vulnerable VM labs** — the current "labs" are safe, in-browser coding exercises. Real isolated attack/defend VMs are a separate infrastructure project (container orchestration, network isolation, abuse prevention, ongoing hosting cost) — deliberately out of scope for this pass.
 - **Front End / Back End / AI-specific tracks** — only IT & Networking was added as a new track this pass, on top of the original 2. Same content pattern, just needs more lessons written.
 - `.env` holds local dev secrets — never commit it. Generate a fresh `AUTH_SECRET` (`openssl rand -hex 32`) and use a real hosted Postgres instance before deploying publicly.
+
+## Career lab checks
+
+With Node.js 24+, run `node --test tests/career-practice.test.mjs` to check scenario scoring, ticket formatting, pathway destinations and education links without dependencies or database access. The full Next.js app still requires installed dependencies, PostgreSQL and configured authentication. No production seeding or billing changes are part of this update.
