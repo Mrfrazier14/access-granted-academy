@@ -20,6 +20,7 @@ export default async function HomePage() {
             <div className="hero-actions">
               <Link href="/tracks" className="btn btn-primary">Choose your learning path</Link>
               <Link href="/professional-skills" className="btn btn-outline">Try the ticketing lab</Link>
+              <Link href="/software-roadmap" className="btn btn-outline">Explore SWE roadmap</Link>
             </div>
             <div className="hero-meta"><span>Free learning tracks</span><span>Practical exercises</span><span>Career development</span></div>
           </div>
@@ -39,6 +40,7 @@ export default async function HomePage() {
           <div className="section-intro"><span className="prompt">career pathways</span><h2>Choose your technical path</h2><p>Four focused pathways built from the Academy&apos;s existing IT, networking, software and security lessons.</p></div>
           <CareerPathways />
           <div className="card skill-callout"><div><span className="path-number">CORE SKILLS / ALL CAREERS</span><h3>Professional skills, communication &amp; ticketing</h3><p>Practice customer support, speaking clearly, problem-solving, analysis, ticket prioritization, documentation and escalation with fictional scenarios.</p></div><Link href="/professional-skills" className="btn btn-primary">Start the free lab</Link></div>
+          <div className="card skill-callout"><div><span className="path-number">SOFTWARE ENGINEERING / FREE-FIRST</span><h3>Build a developer portfolio while you learn</h3><p>Explore practical learning stages, free educational resources, and external certificates you can earn by meeting each provider&apos;s requirements. Practice first; publish real work.</p></div><Link href="/software-roadmap" className="btn btn-outline">View SWE roadmap</Link></div>
         </div>
       </section>
 
