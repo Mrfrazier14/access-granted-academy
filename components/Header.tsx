@@ -6,7 +6,7 @@ export default async function Header() {
 
   return (
     <header className="site-header">
-      <nav className="navbar">
+      <nav className="navbar" aria-label="Main navigation">
         <Link href="/" className="brand">
           <span className="bracket">&lt;</span>Access Granted Academy
           <span className="bracket">/&gt;</span>
@@ -14,6 +14,7 @@ export default async function Header() {
         <div className="nav-links">
           <Link href="/tracks">Learning paths</Link>
           <Link href="/professional-skills">Skills lab</Link>
+          <Link href="/software-roadmap">SWE roadmap</Link>
           <Link href="/ai">AI</Link>
           <Link href="/workshops">Workshops</Link>
           <Link href="/business-training">Business</Link>
